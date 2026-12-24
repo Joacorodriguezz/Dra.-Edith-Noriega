@@ -21,6 +21,7 @@ import ortopedia from "../../assets/tratamientos/ortopedia.webp";
 import laser from "../../assets/tratamientos/laser.webp";
 import blanqueamiento from "../../assets/tratamientos/blanqueamiento.webp";
 import atm from "../../assets/tratamientos/atm.webp";
+import trigemino from "../../assets/tratamientos/trigemino.webp";
 import quirurgica from "../../assets/tratamientos/quirurgica.webp";
 
 import bioLogo from "../../assets/biovitality/isotipo.png";
@@ -79,14 +80,19 @@ const LOOK: Record<string, Look> = {
     tone: "white",
     disc: "var(--surface-tint)",
     ring: "var(--aqua)",
-    variants: [{ label: "Articulación", img: atm, alt: "La ATM une la mandíbula con el cráneo, delante del oído" }]
+    note: " El nervio trigémino se dibuja sobre el hueso para que se vea; parte de su recorrido es interno.",
+    variants: [
+      { label: "Articulación", img: atm, alt: "La ATM une la mandíbula con el cráneo, delante del oído. En aqua, el disco articular" },
+      { label: "Nervio trigémino", img: trigemino, alt: "Las tres ramas del nervio trigémino: hacia la frente, el maxilar superior y la mandíbula" }
+    ]
   },
   "ortodoncia-quirurgica": {
     short: "Ortodoncia quirúrgica",
     tone: "tint",
     disc: "var(--surface)",
     ring: "var(--brand)",
-    variants: [{ label: "Cirugía y ortodoncia", img: quirurgica, alt: "Ortodoncia pre y posquirúrgica" }]
+    note: " Las placas y los tornillos van en el hueso y unen los cortes de la cirugía. La operación la realiza el equipo de cirugía maxilofacial.",
+    variants: [{ label: "Cirugía y ortodoncia", img: quirurgica, alt: "Brackets colocados y placas con tornillos que fijan los huesos maxilares después de la cirugía" }]
   }
 };
 
@@ -267,7 +273,7 @@ const faq = [
   .tx-hero__art { flex: 1 1 460px; min-width: 0; position: relative; }
   .tx-hero__art .en-star { position: absolute; left: 0; top: 4%; --size: 56px; --shape: var(--brand); }
   .tx-hero__art :global(.tx-hero__main) { position: relative; display: block; width: 100%; height: auto; margin-top: 20%; }
-  .tx-hero__art :global(.tx-hero__implant) { position: absolute; right: -2%; top: -4%; width: 22%; height: auto; }
+  .tx-hero__art :global(.tx-hero__implant) { position: absolute; right: -3%; top: -5%; width: 15%; height: auto; }
 
   /* Accesos por área */
   .tx-jump { background: var(--surface); border-block: 1px solid var(--line); padding-block: 14px; }
